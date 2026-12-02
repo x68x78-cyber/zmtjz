@@ -1,0 +1,48 @@
+{
+  "name": "media-matrix-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "dsh/index.js",
+    "lib/client.js",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-desktop-workbenches"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "DSH Local Workbench",
+  "description": "自媒体矩阵工作台：统一管理多账号定位、发布排期、内容复用、数据记录与阶段复盘，本地保存。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/x68x78-cyber/zmtjz.git"
+  },
+  "homepage": "https://github.com/x68x78-cyber/zmtjz#readme",
+  "bugs": {
+    "url": "https://github.com/x68x78-cyber/zmtjz/issues"
+  }
+}
